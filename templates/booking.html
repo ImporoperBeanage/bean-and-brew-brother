@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Book a Table</h2>
+<form method="POST">
+  <label>Name:</label><input type="text" name="name" required>
+  <label>Location:</label>
+  <select name="location">
+    <option>Harrogate</option>
+    <option>Leeds</option>
+    <option>Knaresborough Castle</option>
+  </select>
+  <label>Date:</label><input type="date" name="date" required>
+  <button type="submit">Book Table</button>
+</form>
+{% endblock %}

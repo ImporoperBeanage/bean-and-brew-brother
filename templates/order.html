@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Order Coffee</h2>
+<form method="POST">
+  <label>Name:</label><input type="text" name="name" required>
+  <label>Drink:</label><input type="text" name="drink" placeholder="Latte, Cappuccino..." required>
+  <label>Size:</label>
+  <select name="size">
+    <option>Small</option>
+    <option>Medium</option>
+    <option>Large</option>
+  </select>
+  <button type="submit">Submit Order</button>
+</form>
+{% endblock %}

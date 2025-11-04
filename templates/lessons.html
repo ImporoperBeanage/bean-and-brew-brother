@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Baking Lesson Booking</h2>
+<form method="POST">
+  <label>Name:</label><input type="text" name="name" required>
+  <label>Date:</label><input type="date" name="date" required>
+  <label>Skill Level:</label>
+  <select name="skill">
+    <option>Beginner</option>
+    <option>Intermediate</option>
+    <option>Advanced</option>
+  </select>
+  <button type="submit">Book Lesson</button>
+</form>
+{% endblock %}

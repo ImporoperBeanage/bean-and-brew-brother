@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Welcome to Bean & Brew</h1>
+<p>Book a table, pre-order coffee, or join our baking classes!</p>
+
+<div class="cards">
+  <div class="card">
+    <h3>Order Coffee</h3>
+    <p>Pre-order your favorite drink for collection.</p>
+    <a href="{{ url_for('order') }}" class="btn">Order Now</a>
+  </div>
+  <div class="card">
+    <h3>Book a Table</h3>
+    <p>Reserve a spot at one of our locations.</p>
+    <a href="{{ url_for('booking') }}" class="btn">Book Now</a>
+  </div>
+  <div class="card">
+    <h3>Baking Lessons</h3>
+    <p>Learn to bake with our expert chefs.</p>
+    <a href="{{ url_for('lessons_page') }}" class="btn">Join a Lesson</a>
+  </div>
+</div>
+{% endblock %}
